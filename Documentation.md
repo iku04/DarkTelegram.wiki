@@ -19,10 +19,12 @@ Then, for the most part, all methods will be called through the **$bot** variabl
 
 # Available methods
 
-## init()
+## $bot->init()
 
 The **$bot->init()** method allows you to automatically initialize all variables coming from the Teleram server.
 ### Available variables:
 * $user
 * $chat
 * $message
+
+**The variables must be arranged strictly in this order!**
