@@ -102,7 +102,7 @@ The **$bot->reply()** method allows you to reply to the last sent message (send 
 
 **Avaiable arguments:**
 * **$message** - message we need to send
-* **$parse_mode** _(Optional)_ - the syntax to which we will pass the markup
+* **$reply_markup** _(Optional)_ - buttons that we need to send along with the message _(InlineKeyMarkup object)_
 
 **Usage example:**
 ```php
@@ -151,3 +151,39 @@ $bot->sendMessage($bot->chat_id, "Welcome, User!", reply_markup: $keyboard->buil
 ```
 
 The keyboard that we created earlier will be attached to the message.
+
+# Methods of the Message object
+
+## Edit message
+
+```php
+$message->edit('New Text');
+```
+
+**Avaiable arguments:**
+* **$text** - message we need to send
+* **$parse_mode** _(Optional)_ - the syntax to which we will pass the markup
+* **$reply_markup** _(Optional)_ - buttons that we need to send along with the message _(InlineKeyMarkup object)_
+
+## Delete message
+
+```php
+$message->delete();
+```
+
+**Avaiable arguments:**
+* _NONE_
+
+
+# Methods of the Chat object
+
+## Change chat title
+
+> Using this method is not possible in private chats.
+
+```php
+$chat->setTitle('title');
+```
+
+**Avaiable arguments:**
+* **$title** - new chat title we need to save.
