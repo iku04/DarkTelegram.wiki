@@ -1,5 +1,3 @@
-# DarkTelegram Documentation
-
 # Initialization
 
 The library is initialized by creating an instance of the **DarkTelegram** class. The argument should be the bot token that was issued by **@BotFather**.
